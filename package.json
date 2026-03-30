@@ -1,0 +1,48 @@
+{
+  "name": "clinic-management-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for clinic management - patients, appointments, visits, and prescriptions",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "clinic-management-mcp": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsc --watch",
+    "clean": "rm -rf dist",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "mcp",
+    "clinic",
+    "healthcare",
+    "patient-management",
+    "appointments",
+    "medical"
+  ],
+  "author": "netflypsb",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "sqlite": "^5.1.1",
+    "sqlite3": "^5.1.7",
+    "zod": "^3.23.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/netflypsb/clinic-management-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/netflypsb/clinic-management-mcp/issues"
+  },
+  "homepage": "https://github.com/netflypsb/clinic-management-mcp#readme"
+}
